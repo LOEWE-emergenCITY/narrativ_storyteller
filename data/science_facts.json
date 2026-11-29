@@ -1,16 +1,16 @@
 {
   "blackout": "https://ehubcities.de/krisenszenarien/#stromausfall",
   "comm_down": "https://ehubcities.de/krisenszenarien/#telekommunikationsausfall",
-  "eHUB_idea": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#ehub",
-  "powerSharing": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#ehub",
-  "powerSharing_critical_infrastructures": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#ehub",
-  "CarBattery": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#ehub",
-  "LoraWAN": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#dtn",
-  "DTN": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#dtn",
-  "drones": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#fink",
-  "drones_can_deliver_medics": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#fink",
-  "litfasssaeulen_DTN": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#litfasssaeule",
-  "smartspeaker": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#smartspeaker",
-  "smartspeaker_interacts_with_eHUB": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#smartspeaker",
-  "power": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#ehub"
+  "eHUB_idea": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#ehub-die-idee",
+  "powerSharing": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#stromnetz-und-inselnetz-als-nutzungsgemeinschaft",
+  "powerSharing_critical_infrastructures": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#ehubs-resiliente-stromnetze",
+  "CarBattery": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#elektroautos-als-mobile-batteriespeicher",
+  "LoraWAN": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#umsetzung-mit-lorawan",
+  "DTN": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#verzoegerungstolerantes-netzwerk",
+  "drones": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#fink-fliegendes-informationsnetz",
+  "drones_can_deliver_medics": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#fink-transport",
+  "litfasssaeulen_DTN": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#informationen-in-der-krise",
+  "smartspeaker": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#smartspeaker-hinweisgeber",
+  "smartspeaker_interacts_with_eHUB": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#automatisierte-absicherung",
+  "power": "https://ehubcities.de/krisenszenarien/forschungsaspekte/#ehubs-die-stromversorgung"
 }
